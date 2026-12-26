@@ -1,0 +1,138 @@
+{
+  "generatedAt": "2026-12-26 09:29 UTC",
+  "target": "a local production build",
+  "commands": [
+    {
+      "name": "Type check",
+      "command": "npx tsc --noEmit",
+      "result": "pass",
+      "detail": "No type errors"
+    },
+    {
+      "name": "Unit tests",
+      "command": "npx vitest run",
+      "result": "pass",
+      "detail": "39 passed (39)"
+    },
+    {
+      "name": "Production build",
+      "command": "npx next build",
+      "result": "pass",
+      "detail": "Build finished"
+    },
+    {
+      "name": "Route checks, no cookies",
+      "command": "node scripts/check-routes.mjs",
+      "result": "pass",
+      "detail": "20 of 20 routes passed"
+    },
+    {
+      "name": "Browser test, F1 to F8",
+      "command": "node scripts/check-browser.mjs",
+      "result": "pass",
+      "detail": "8 of 8 claims passed in Chromium"
+    },
+    {
+      "name": "User entry",
+      "command": "node scripts/check-browser.mjs",
+      "result": "pass",
+      "detail": "Landing to dashboard as Nadia; tour skipped; Bangla headings shown"
+    },
+    {
+      "name": "Admin entry",
+      "command": "node scripts/check-browser.mjs",
+      "result": "pass",
+      "detail": "Weights, role and AI switch changed and logged; a total of 105 was refused"
+    },
+    {
+      "name": "Viewer limits",
+      "command": "node scripts/check-browser.mjs",
+      "result": "pass",
+      "detail": "Viewer cannot approve"
+    },
+    {
+      "name": "AI evaluation",
+      "command": "node scripts/check-browser.mjs",
+      "result": "pass",
+      "detail": "Local rules engine: 9 of 10, 2 of 2 refusals; paired test passed"
+    },
+    {
+      "name": "Data tools",
+      "command": "node scripts/check-browser.mjs",
+      "result": "pass",
+      "detail": "Export gave valid JSON and delete emptied storage"
+    },
+    {
+      "name": "Slides",
+      "command": "node scripts/check-browser.mjs",
+      "result": "pass",
+      "detail": "8 and 10 slides, both buttons work"
+    },
+    {
+      "name": "Save own bid",
+      "command": "node scripts/check-browser.mjs",
+      "result": "pass",
+      "detail": "A pasted RFP was saved as a bid and drafted"
+    },
+    {
+      "name": "375px layout",
+      "command": "node scripts/check-browser.mjs",
+      "result": "pass",
+      "detail": "20 pages, no sideways page scroll"
+    },
+    {
+      "name": "Console errors",
+      "command": "node scripts/check-browser.mjs",
+      "result": "pass",
+      "detail": "None in the pages checked"
+    },
+    {
+      "name": "Live link",
+      "command": "Deployment",
+      "result": "not run",
+      "detail": "These results come from a local production build, not a public link"
+    }
+  ],
+  "claims": [
+    {
+      "id": "F1",
+      "result": "pass",
+      "detail": "14 requirements, 12 Mandatory, 2 Optional, each with a clause number"
+    },
+    {
+      "id": "F2",
+      "result": "pass",
+      "detail": "Example text gave 10 requirements, an uploaded .txt gave 2, and a .pdf was refused"
+    },
+    {
+      "id": "F3",
+      "result": "pass",
+      "detail": "86, Go, with sub-scores 30, 20, 9, 12 and 15"
+    },
+    {
+      "id": "F4",
+      "result": "pass",
+      "detail": "Clause 2.4 gave 10 words citing E-07. Clause 2.3 gave “No evidence found, needs a person”"
+    },
+    {
+      "id": "F5",
+      "result": "pass",
+      "detail": "49 Blocked changed to 84.3"
+    },
+    {
+      "id": "F6",
+      "result": "pass",
+      "detail": "Old and new deadline shown, clause 2.2 rewritten and its approval reset"
+    },
+    {
+      "id": "F7",
+      "result": "pass",
+      "detail": "Owner, comment and approval saved, with 3 new audit entries"
+    },
+    {
+      "id": "F8",
+      "result": "pass",
+      "detail": "Timestamp shown and tenderpilot-bid-B.html downloaded with matrix, answers and evidence list"
+    }
+  ]
+}
